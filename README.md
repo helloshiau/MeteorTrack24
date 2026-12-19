@@ -7,8 +7,7 @@ You can use IP surveillance camera, USB camera, or even RaspberryPi camera to ca
 <img width="854" height="681" alt="image" src="https://github.com/user-attachments/assets/493f46fb-1a8c-4518-9a56-9e957db90769" />  <img width="983" height="610" alt="image" src="https://github.com/user-attachments/assets/3d0368a4-447d-4224-8ad4-bca4845760b2" />
 
 Installation 1. Download MeteorTrack24e.zip download link:
-
-https://drive.google.com/drive/folders/ 1T7OMXdHvT4pyZAeBIQVW729zTh__bbpT?usp=drive_link
+https://drive.google.com/drive/folders/1T7OMXdHvT4pyZAeBIQVW729zTh__bbpT?usp=drive_link
 
 2. Unzip MeteorTrack24e.zip and copy the whole folder “MeteorTrack24e” to a folder such as “My Document” or “Desktop” 
 3. Open the folder “MeteorTrack24e” and execute the file MeteorTrack24e.exe 
